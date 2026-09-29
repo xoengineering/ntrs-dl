@@ -1,0 +1,5 @@
+#!/usr/bin/env ruby
+
+require 'ntrs/downloader'
+
+exit NTRS::Downloader::CLI.new(ARGV).run
