@@ -1,0 +1,1409 @@
+General Disclaimer
+One or more of the Following Statements may affect this Document
+
+This document has been reproduced from the best copy furnished by the
+organizational source. It is being released in the interest of making available as
+much information as possible.
+
+This document may contain data, which exceeds the sheet parameters. It was
+furnished in this condition by the organizational source and is the best copy
+available.
+
+This document may contain tone-on-tone or color graphs, charts and/or pictures,
+which have been reproduced in black and white.
+
+This document is paginated as submitted by the original source.
+
+Portions of this document are not fully legible due to the historical nature of some
+of the material. However, it is the best reproduction available from the original
+submission.
+
+Produced by the NASA Center for Aerospace Information (CASI)
+
+•
+;
+
+,
+
+.'
+
+.
+
+.
+
+OPERATION LION - REPORT FOR NETWORK
+ALERT DURING APOLLO 12
+
+6 January 1970
+
+Prepared by
+Lockheed Electronics Company
+for
+Lunar and Earth Sciences Division
+Under NASA Contract NAS 9-5191
+LEC Document 645D.21.o46
+
+Approved
+
+b~) ~.()
+ection Supervisor
+
+Approved by
+
+Ir< .5?!
+
+!~ Ui.t.rV
+
+D'partment Manager
+
+NASA Manned Spacecraft Center
+HOllston, Texas
+
+'.1'''
+
+1-7-70
+
+•
+,
+
+PREFACE
+
+This report has been prepared by Lockheed Electronics Company for
+the Geophysics Branch of the Lunar and Earth Sciences Division,
+by Mr. Louis E. Schneider under Action Documentation 3044-AD-03-02
+of the NASA Contract NAS 9-5191.
+
+"
+
+'!
+
+"t
+,.,f
+"
+
+f
+
+(
+i
+j
+
+i
+
+•
+.....- ...
+
+,.,
+
+~.
+
+TABLE OF CONTENTS
+
+PREFACE
+
+i
+
+INTRODUCTION
+
+1
+
+OBJECTIVES
+
+1
+
+EVENT REPORTS
+
+1
+
+ALPHONSUS EVENT
+
+2
+
+Transcript of MSL GOSS Line Tape
+
+2
+
+COMMENTS
+FIGURE I
+TABLE I
+
+4
+
+(Communications Flow Chart)
+
+5
+
+(Event Reports, Apollo 12)
+
+6
+
+TABLE II (Apollo 8 - 12 Report Statistics)
+FIGURE 2
+
+7
+
+(Lunar Reference Mosaic)
+
+10
+
+..
+
+~
+
+~
+
+j
+
+•
+
+OPERATION LION - REPORT FOR NETWORK
+ALERT DURING APOLLO 12
+
+..
+INTRODUCTION
+
+Lockheed Electronics Company, under Support Contract NAS 9-5191, again
+coordinated opera.tion LION for the NASA,
+
+~C,
+
+Geophysics Branch.
+
+Communi-
+
+cations support was furnished by the Smithsonian Center for Short-Lived
+Phenomena in Cambridge, Massachusetts.
+
+Their separate report documents
+
+all TLP observations sent in by LION members during the Apollo 12 mission
+
+alert.
+OBJECTIVES
+The primary objective for operation LION during this mis:ion was to obtain
+spectrograms and/or photographs of transient events.
+Several LION associates have sent in clear and interesting photographs of
+the moon but no spectrograms have been received.
+studied by qualified people.
+report.
+
+The photographs
+
+a~e
+
+being
+
+Results will be announced in the next operations
+
+The second objective of this operation was to obtain Apollo confirmation of
+earth-based lunar event sightings.
+
+Confirmation of an event reported in
+
+Alphonsus was attempted but was unsuccessful.
+EVENT REPORTS
+Routine procedures for communications and data recording are now well
+established and have been described in previous LION reports. A schematic
+of the communications network is presented in Figure 1.
+The LION desk was manned by Lockheed personnel and a NASA monitor from 1200
+hours, November 17, to 2400 hours, November 21. During thjs period, twentytwo positive reports were received through the Smithsonian Center.
+
+-1-
+
+..
+
+"
+
+•
+"
+
+•
+Reports mailed to the Center have increased the number of positive reports
+to fifty-nine.
+
+Table I presents a tabulation of event reports recorded in
+
+the Staff Support Room during the mission and those received by mail at
+the Smithsonian Center after splash-down.
+
+The last report on this list was
+
+not received in time to be included in the Smithsonian report.
+
+All other
+
+reports are documented in their December 19 publication.
+The total number of transient events observed was smaller than the record
+number observed during Apollo 11.
+
+This is probably due to two factors.
+
+Adverse weather conditions during part or all of the mission alert were reported fram many parts of the world.
+moon
+
+durin.~
+
+possible for
+
+In addition, the declination of the
+
+thr; first quarter made spectral observations difficult or imso~e
+
+observatories in the northern hemisphere.
+
+Although the number
+
+c;..:,'
+
+events reported was smaller t.han for Apollo 11, the
+
+number of event locations was the same.
+
+Areas reported active are located
+
+on Figure 2.
+ALPHONSUS EVENT
+On November 20 at 0425 GMT, a report of activity in the crater Alphonsus
+was received from ASTRONET.
+
+Since the event was confirmed by three
+
+different observation stations, a request for Apollo confirmation was forwarded to Mission Control.
+The transcript of MSL GOSS Line Tape #88/2 that documents the resulting
+communication is recorded below.
+
+*********************.****************
+05 15
+
+54
+
+59
+
+Okay, Dick. And we also have one
+extra thing here. You can observe
+a transient event. You should take
+photos and observe Alphonsus at a
+GET of 136:00:02. You need not change
+film. You can go with the Hasselblad
+80-millimeter lens if you want to take
+photos, and you can go with f:4,250,
+
+CC
+
+-2-
+
+. ~
+
+,. ••
+
+j'.
+
+I
+1
+1
+
+•
+,
+
+at infinity. ~~c transient event, area 7.
+Your brightening between the central peak
+and west wall, 100 nautical miles south of
+track, use window number 1, and it can be
+performed in the 8-158 attitude.
+
+..
+05
+
+15
+
+56
+
+05
+
+15
+
+05
+
+55
+
+CMP
+
+Roger. I copy at 136=00:02, El Hasselblad,
+80 millimeter, f:4, 1/250th, and it's going
+to be area 7, window 1, 110 south, and say
+what it is again, please?
+
+57 12
+
+CC
+
+Okay, Dick, that's a brightening between the
+central peak and west wall.
+
+15
+
+57
+
+29
+
+CMP
+
+Ok~ •
+
+05
+
+15
+
+57
+
+32
+
+CC
+
+Roger, Di ck.
+
+05
+
+15
+
+59
+
+41
+
+CMF
+
+Houston, Clipper.
+
+05
+
+15
+
+59
+
+44
+
+CC
+
+Clipper, Houston.
+
+05
+
+15
+
+59
+
+49
+
+CMP
+
+Roger.
+
+05
+
+15
+
+59
+
+56
+
+CC
+
+Dick, say again.
+
+05
+
+16
+
+00
+
+03
+
+CMP
+
+The transient event, is that in the crater
+Theophilus?
+
+05 16 00
+
+08
+
+CC
+
+That's at Alphonsus, Dick.
+
+I've got the camera now.
+look at it.
+
+I'll take a
+
+Go ahead.
+
+Is that in the crater Theophilus?
+Would you -
+
+05
+
+CMP
+
+Okay.
+
+05
+
+16
+
+CC
+
+Again, Alphonsus and a brightening between
+the central peak and west wall.
+
+05
+i
+
+16 00 16
+
+16 00
+
+30
+
+(''MP
+
+Okay.
+
+05
+
+16
+
+04
+
+28
+
+CMP
+
+Houston, this is Clipper.
+completed.
+
+05
+
+16 04
+
+33
+
+CC
+
+Roger, Clipper. Copy complete.
+visual on that transient event?
+
+05
+
+16
+
+43
+
+CMP
+
+I didn't see anything out there. There is a
+dark area in between the central peak and
+the west wall, but I can't tell what it is.
+Looked a little bit darker than the rest of
+the surrounding area. It's quite a ways
+away, so - I really can't see much down there.
+
+00 17
+
+".
+
+04
+
+I've got it.
+
+***********************************
+-3-
+
+That first
+
+~ass
+
+is
+
+What was the
+
+•
+,
+
+Time laps between the reported event sighting and the Apollo negative report
+was nearly five hours.
+
+Once again, it was unfortunate that the
+
+~pacecraft
+
+was not in a favorable position for observing a lunar feature during the time
+frame of an event sighting.
+COMMENTS
+As for previous operation LION mission summaries, it is not possible to arrive
+at any conclusions.
+
+Valuable data have been obtained but they are yet to be
+
+evaluated.
+A statistical study of event reports acquired during Apollo missions 8 through
+12 has been discussed.
+
+>
+
+t
+i
+,
+
+A tabulation of thesp data is included in Table 2.
+
+It is obvious that the proposed stuQy will be more meaningful if additional
+reports can be added to those obtained by the LION operation.
+
+Sources of
+
+additional data have been made available to operation LION and will be'incorporated with reports on file, should a statistical study develop.
+
+Such a
+
+program would be the subject of a separate report to be mailed to all members
+of the network.
+
+,
+,', t
+(
+
+.,
+
+,
+
+'.
+
+-4··
+
+~
+
+---------,----
+
+s
+
+,.
+
+Ike
+
+'II
+
+.a •• '11)''114.,
+
+. . . . . .",., . . . . . . '4• • •
+
+·'.1.'#!' ' ' ' ___ ~:~._.~.
+
+•
+
+?erv.~a::~~)
+
+?;on
+Spacecraft
+
+Regi ons wi th many obse"ers
+may communicate through a
+central station
+
+",
+
+I
+
+'f'
+
+Smithsonian
+Center
+(cambridge. Mass •
+
+(Hot Line)
+
+LIOll DESK
+
+..
+
+MIBBIOll
+COI'l'ROL
+
+•
+
+aMlJNICATIONS FLOW CHART
+Lunar International Observers Network
+Figure I
+
+"
+
+•
+,
+
+j
+
+i
+
+t
+i
+
+I
+•
+I
+
+I
+I
+I
+J
+,
+
+i
+.!
+
+TABLE I
+Event Reports. Apollo 12
+Feature
+
+SSR
+
+Al}lhonsus
+Argaeus
+
+2
+
+Aristarchus
+Aristote1es
+Birt
+Caucasus Mts.
+Censorinus
+Chevalier A
+Copernicus
+Dionysius
+Eratosthenes
+Eucl1des
+
+7
+
+'!
+'j
+
+t
+!
+
+1
+
+Total
+2
+
+1
+
+1
+
+8
+
+15
+1
+1
+1
+4
+
+1
+
+1
+1
+4
+1
+1
+2
+
+1
+1
+
+1
+
+1
+
+?
+
+1
+
+1
+
+3
+1
+
+Kepler
+Lambert
+Landsberg
+Mare Serenitatus
+Mara Tranquil1itatis
+Maske>lyne
+
+2
+2
+
+1
+
+Eudoxus
+Gassendi
+Goldschmidt
+
+I
+j
+
+Post
+Mission
+
+2
+1
+
+1
+1
+4
+1
+2
+1
+
+1
+1
+
+1
+
+1
+
+1
+
+2
+
+3
+
+1
+
+1
+
+2
+1
+
+1
+
+1
+
+1
+
+T.
+Minelaus
+Piton
+Proclus
+Ptolemaeus
+Ro£s D
+Schroter's Valley
+50° N. 45 W
+
+1
+
+1
+
+M~er
+
+1
+
+2
+1
+
+1
+
+2
+1
+1
+1
+
+37
+
+59
+
+2
+1
+
+1
+
+60° s. 80 W
+22
+
+-6-
+
+,
+,
+
+•
+TABLE II
+
+Apollo 8 - 12 Report Statistics
+Lunar
+Fe a.ture
+
+Reports for Apollo Missions
+8
+
+10
+
+11
+
+12
+
+Reports Confirmed by 2 or more
+Observers
+
+8
+
+Tota.l
+
+10
+
+'llota1
+
+12
+
+11
+
+I
+Alphonsus
+Arar;o/Sinas
+Arg&eus
+Ar1starchus
+Ar1stoteles
+
+1
+1
+
+2
+
+~tlas
+
+41
+
+15
+
+85
+
+Ball:aud
+Biela
+Biot
+
+1
+
+5
+
+7
+
+1
+1
+
+1
+
+Birt
+
+1
+
+1
+
+1
+1
+
+~auchy
+
+1
+
+2
+
+1
+
+~ouger
+
+14
+
+1
+
+1
+
+1
+
+1
+
+1
+
+1
+
+22
+
+2
+
+1
+1
+
+7
+
+2
+
+3
+
+1
+
+Copernicus
+
+2
+
+1
+6
+1
+2
+
+D~onyaius
+
+2
+
+2
+
+~ratosthenes
+
+2
+
+2
+
+~clides
+
+1
+
+1
+
+1
+
+2
+
+pusendi
+
+4
+
+4
+
+POldscbmidt
+primaldi
+
+1
+
+1
+
+1
+
+~uericke
+
+1
+
+1
+
+...ensorinus
+Chevalier A
+
+1
+
+4
+
+1
+
+~oxus
+
+!larpalus
+iJ'anasen
+
+1
+
+1
+
+•
+
+-
+
+I
+
+6
+
+5
+
+1
+2
+
+2
+
+1
+
+~pler
+
+1
+
+~ ..ttt
+
+1
+
+1
+
+~ert
+
+I
+
+3
+
+2
+
+1
+
+1
+
+1
+
+-7-
+
+•
+
+•
+,
+
+'l'ABLE II (Continued)
+Apollo 8 - 12 Report Statistics
+
+--.-
+
+..
+;
+
+Reports for Apollo Missions
+
+Lunar
+Feature
+
+Observers
+8
+
+10
+
+11
+
+Landsberg
+
+12
+
+Totnl
+
+1
+
+1
+1
+
+~aurolycus
+
+1
+
+~ayer
+
+T.
+t-1enelaus
+
+1
+1
+
+1
+
+1
+
+3
+
+I~
+
+1
+
+1
+
+I
+1
+
+1
+
+2
+
+2
+1
+
+lPosidonius
+
+1
+1
+
+1
+
+2
+
+~olem~
+
+P.abi Levi
+
+2
+
+4
+1
+
+1
+
+~oss D
+
+2
+1
+
+~roclus
+
+Jl'heophilus
+lVerkes
+
+~aucasus
+
+60s. 8:OW
+
+5
+
+1
+
+1
+
+1
+
+1
+1
+
+1
+
+1
+
+1
+
+Valley
+
+Mare Crisium
+It Serenitatus
+KTranqui11tatis
+rJON___ 45W
+
+4
+
+2
+
+Mts.
+
+~chroter's
+
+•
+
+1
+
+5
+
+I)outhern CusP
+
+Tot pol
+
+12
+
+3
+
+1
+
+~
+
+Pickering
+Pierce
+Piton
+
+11
+
+2
+
+1
+
+~oretus
+
+.
+
+1
+
+1
+
+~askelyne
+
+10
+
+1
+
+1
+
+-
+
+8
+
+]
+
+1
+
+Lanarenus
+',fanilit!!;
+~anzinus
+
+Reports Confirmed by 2 or more
+
+1
+3
+
+,
+
+2
+
+2
+
+1
+
+1
+4
+
+1
+
+1
+
+i 1
+
+1
+
+I
+
+-8-
+
+I
+
+¥lleas'l.,44_ $ .
+.. ........ g~24~A~,~q~_~..~4~.~~§U~~c_•••••~.'--~----~"'.C•••
+4
+
+~~"~ --~~""".A
+____
+•.•.••.•as
+........~.. ..•.•
+a~4i."~J,, 4$
+
+TABLE II (Conti)'lued)
+Apollo 8 - 12 Report Statistics
+
+Lunar
+
+Reports for Apollo Missions
+
+Feature
+8
+
+10
+
+12
+
+11
+
+Total
+
+2° N, 27() E
+
+1
+1
+
+10
+
+11
+
+12
+
+Total
+
+1
+
+5
+
+e
+
+3
+
+17
+
+1
+
+1
+
+8
+
+1
+
+w
+
+Reports Confirmed by 2 or more
+Observ'::rs
+
+1
+
+5° N, 8°
+12° N, 8°
+
+w
+10
+
+TOTAL
+
+Negative Reports
+
+1
+
+34
+
+83
+
+59
+
+186
+
+G
+
+60
+
+151
+
+1~7
+
+354
+
+•
+I
+
+J
+
+f
+i
+,
+
+-9-
+
+"
+
+~
+
+.,
+
+...
+
+Lf M I
+
+USAF LUNAR REFERENCE MOSAIC
+
+FIGURE 2
+
+NASA -
+
+M SC
+
