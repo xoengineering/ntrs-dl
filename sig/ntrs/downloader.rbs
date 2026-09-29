@@ -1,0 +1,5 @@
+module NTRS
+  module Downloader
+    VERSION: String
+  end
+end
